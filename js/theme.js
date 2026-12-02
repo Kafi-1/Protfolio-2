@@ -1,0 +1,1 @@
+(()=>{try{const saved=localStorage.getItem("kafi-theme");const system=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=saved||system}catch(e){document.documentElement.dataset.theme="light"}})();
